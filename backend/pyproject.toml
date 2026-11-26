@@ -1,0 +1,41 @@
+[tool.poetry]
+name = "feira-da-terra-api"
+version = "0.1.0"
+description = "API do marketplace agricola Feira da Terra"
+authors = []
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.14"
+fastapi = ">=0.115,<1.0"
+uvicorn = {version = ">=0.34,<1.0", extras = ["standard"]}
+sqlalchemy = ">=2.0,<2.1"
+psycopg = {version = ">=3.2,<4.0", extras = ["binary"]}
+alembic = ">=1.14,<2.0"
+pydantic-settings = ">=2.7,<3.0"
+email-validator = ">=2.2,<3.0"
+pwdlib = {version = ">=0.2,<1.0", extras = ["argon2"]}
+pillow = ">=12.2,<14.0"
+tzdata = ">=2025.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8.3,<10.0"
+httpx = ">=0.28,<1.0"
+ruff = ">=0.9,<1.0"
+pytest-cov = ">=6.0,<8.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/api/*.py" = ["B008"]
+"app/api/routes/*.py" = ["B008"]
+"app/main.py" = ["B008"]
