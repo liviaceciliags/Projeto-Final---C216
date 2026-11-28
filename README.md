@@ -5,7 +5,7 @@ A versão final do projeto está disponível na branch [`projeto-final`](https:/
 
 ## Vídeo demonstrativo
 
-**Link do vídeo:** [INSERIR_LINK_DO_VIDEO](https://youtu.be/Px5EcewQtMY)
+**Link do vídeo:** [Feira da Terra - YouTube](https://youtu.be/Px5EcewQtMY)
 
 O vídeo apresenta o objetivo do projeto, a arquitetura, a execução com Docker Compose, as principais funcionalidades, a persistência dos dados e os testes automatizados.
 
